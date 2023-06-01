@@ -1,3 +1,7 @@
+# This project was upgraded with external_updater.
+# Usage: tools/external_updater/updater.sh update rust/crates/linkme
+# For more info, check https://cs.android.com/android/platform/superproject/+/master:tools/external_updater/README.md
+
 name: "linkme"
 description: "Safe cross-platform linker shenanigans"
 third_party {
@@ -7,14 +11,13 @@ third_party {
   }
   url {
     type: ARCHIVE
-    value: "https://static.crates.io/crates/linkme/linkme-0.3.9.crate"
+    value: "https://static.crates.io/crates/linkme/linkme-0.3.10.crate"
   }
-  version: "0.3.9"
-  # Dual-licensed, using the least restrictive per go/thirdpartylicenses#same.
+  version: "0.3.10"
   license_type: NOTICE
   last_upgrade_date {
     year: 2023
-    month: 5
-    day: 9
+    month: 6
+    day: 1
   }
 }
