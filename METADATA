@@ -1,0 +1,20 @@
+name: "linkme"
+description: "Safe cross-platform linker shenanigans"
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/linkme"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/linkme/linkme-0.3.9.crate"
+  }
+  version: "0.3.9"
+  # Dual-licensed, using the least restrictive per go/thirdpartylicenses#same.
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2023
+    month: 5
+    day: 9
+  }
+}
