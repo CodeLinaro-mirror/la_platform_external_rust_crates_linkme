@@ -13,7 +13,7 @@
 edition = "2021"
 rust-version = "1.62"
 name = "linkme"
-version = "0.3.9"
+version = "0.3.10"
 authors = ["David Tolnay <dtolnay@gmail.com>"]
 description = "Safe cross-platform linker shenanigans"
 documentation = "https://docs.rs/linkme"
@@ -38,7 +38,7 @@ name = "module_2015"
 edition = "2015"
 
 [dependencies.linkme-impl]
-version = "=0.3.9"
+version = "=0.3.10"
 
 [dev-dependencies.once_cell]
 version = "1.16"
